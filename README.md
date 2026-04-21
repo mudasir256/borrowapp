@@ -35,3 +35,4 @@ npm run build
 - Works offline
 - Service worker caching
 - Local data storage with Dexie
+# borrowapp
